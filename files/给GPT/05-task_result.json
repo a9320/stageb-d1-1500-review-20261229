@@ -1,0 +1,379 @@
+﻿{
+    "run_id":  "stageb-d1-20261229-1500",
+    "task_name":  "BenchPilot-D1-Guard-stageb-d1-20261229-1500",
+    "started":  "2026-12-29T14:21:00.769+08:00",
+    "steps":  [
+                  {
+                      "step":  "register_xml_disabled",
+                      "ok":  true,
+                      "detail":  {
+                                     "state":  "Disabled"
+                                 }
+                  },
+                  {
+                      "step":  "export_xml_and_structure_parse",
+                      "ok":  true,
+                      "detail":  {
+                                     "sha256":  "cbec6a07bfd4d6b2db8a3cce1ce03a7f8136dc53dc11270f88c20c4125c12840",
+                                     "note":  "XML omits LogonType (schema enum S4U/Password/InteractiveToken only; SYSTEM default); LogonType verified via Get-ScheduledTask Principal.LogonType",
+                                     "object_principal":  {
+                                                              "user_id":  "SYSTEM",
+                                                              "run_level":  "Highest",
+                                                              "logon_type":  "ServiceAccount"
+                                                          },
+                                     "parsed":  {
+                                                    "trigger_element_children":  0,
+                                                    "trigger_names":  [
+
+                                                                      ],
+                                                    "enabled":  "false",
+                                                    "user_id":  "S-1-5-18",
+                                                    "logon_type":  "",
+                                                    "run_level":  "HighestAvailable",
+                                                    "command":  "powershell.exe",
+                                                    "arguments":  "-NoProfile -NonInteractive -ExecutionPolicy Bypass -File \"C:\\ProgramData\\bench-pilot-guard\\stageb-d1-20261229-1500\\ps_d1_guard.ps1\" -RunId stageb-d1-20261229-1500 -TaskName BenchPilot-D1-Guard-stageb-d1-20261229-1500 -ProtectedDir \"C:\\ProgramData\\bench-pilot-guard\\stageb-d1-20261229-1500\" -OutDir \"C:\\ProgramData\\bench-pilot-guard\\stageb-d1-20261229-1500\\out\"",
+                                                    "execution_time_limit":  "PT5M",
+                                                    "multiple_instances":  "IgnoreNew",
+                                                    "description":  "Phase B D1 guard (run-id stageb-d1-20261229-1500)"
+                                                }
+                                 }
+                  },
+                  {
+                      "step":  "sddl_set_and_verify",
+                      "ok":  true,
+                      "detail":  {
+                                     "before":  "O:S-1-5-21-1412413870-2326339522-2936311791-1001G:S-1-5-21-1412413870-2326339522-2936311791-513D:(A;ID;0x1f019f;;;BA)(A;ID;0x1f019f;;;SY)(A;ID;FA;;;S-1-5-21-1412413870-2326339522-2936311791-1001)(A;;FR;;;SY)",
+                                     "target":  "O:BAG:SYD:P(A;;FA;;;SY)(A;;FA;;;BA)",
+                                     "after":  "O:BAG:SYD:(A;;FA;;;SY)(A;;FA;;;BA)(A;;FR;;;SY)"
+                                 }
+                  },
+                  {
+                      "step":  "collect_acls",
+                      "ok":  true,
+                      "detail":  {
+                                     "task_file":  {
+                                                       "path":  "C:\\Windows\\System32\\Tasks\\BenchPilot-D1-Guard-stageb-d1-20261229-1500",
+                                                       "owner":  "BUILTIN\\Administrators",
+                                                       "protected":  true,
+                                                       "reparse":  false,
+                                                       "access":  [
+                                                                      {
+                                                                          "type":  "Allow",
+                                                                          "identity":  "NT AUTHORITY\\SYSTEM",
+                                                                          "rights":  "FullControl",
+                                                                          "inherited":  false
+                                                                      },
+                                                                      {
+                                                                          "type":  "Allow",
+                                                                          "identity":  "BUILTIN\\Administrators",
+                                                                          "rights":  "FullControl",
+                                                                          "inherited":  false
+                                                                      }
+                                                                  ]
+                                                   },
+                                     "taskcache_root":  {
+                                                            "subkey":  "SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Schedule\\TaskCache",
+                                                            "status":  "OK",
+                                                            "exists":  true,
+                                                            "owner":  "NT AUTHORITY\\SYSTEM",
+                                                            "access":  [
+                                                                           {
+                                                                               "type":  "Allow",
+                                                                               "identity":  "NT AUTHORITY\\SYSTEM",
+                                                                               "rights":  "FullControl",
+                                                                               "inherited":  false
+                                                                           },
+                                                                           {
+                                                                               "type":  "Allow",
+                                                                               "identity":  "BUILTIN\\Administrators",
+                                                                               "rights":  "Delete, ReadKey",
+                                                                               "inherited":  false
+                                                                           }
+                                                                       ],
+                                                            "error":  null
+                                                        },
+                                     "taskcache_tree":  {
+                                                            "subkey":  "SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Schedule\\TaskCache\\Tree",
+                                                            "status":  "OK",
+                                                            "exists":  true,
+                                                            "owner":  "NT AUTHORITY\\SYSTEM",
+                                                            "access":  [
+                                                                           {
+                                                                               "type":  "Allow",
+                                                                               "identity":  "NT AUTHORITY\\SYSTEM",
+                                                                               "rights":  "FullControl",
+                                                                               "inherited":  false
+                                                                           },
+                                                                           {
+                                                                               "type":  "Allow",
+                                                                               "identity":  "BUILTIN\\Administrators",
+                                                                               "rights":  "Delete, ReadKey",
+                                                                               "inherited":  false
+                                                                           }
+                                                                       ],
+                                                            "error":  null
+                                                        },
+                                     "taskcache_task":  {
+                                                            "subkey":  "SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Schedule\\TaskCache\\Tree\\BenchPilot-D1-Guard-stageb-d1-20261229-1500",
+                                                            "status":  "OK",
+                                                            "exists":  true,
+                                                            "owner":  "NT AUTHORITY\\SYSTEM",
+                                                            "access":  [
+                                                                           {
+                                                                               "type":  "Allow",
+                                                                               "identity":  "NT AUTHORITY\\SYSTEM",
+                                                                               "rights":  "FullControl",
+                                                                               "inherited":  false
+                                                                           },
+                                                                           {
+                                                                               "type":  "Allow",
+                                                                               "identity":  "BUILTIN\\Administrators",
+                                                                               "rights":  "Delete, ReadKey",
+                                                                               "inherited":  false
+                                                                           }
+                                                                       ],
+                                                            "error":  null
+                                                        },
+                                     "taskcache_guid":  {
+                                                            "id":  "{85E464DE-CA41-436A-BC3F-A41D13C1F2F2}\u0000",
+                                                            "acl":  {
+                                                                        "subkey":  "SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Schedule\\TaskCache\\Tasks\\{85E464DE-CA41-436A-BC3F-A41D13C1F2F2}\u0000",
+                                                                        "status":  "OK",
+                                                                        "exists":  true,
+                                                                        "owner":  "NT AUTHORITY\\SYSTEM",
+                                                                        "access":  [
+                                                                                       {
+                                                                                           "type":  "Allow",
+                                                                                           "identity":  "NT AUTHORITY\\SYSTEM",
+                                                                                           "rights":  "FullControl",
+                                                                                           "inherited":  false
+                                                                                       },
+                                                                                       {
+                                                                                           "type":  "Allow",
+                                                                                           "identity":  "BUILTIN\\Administrators",
+                                                                                           "rights":  "Delete, ReadKey",
+                                                                                           "inherited":  false
+                                                                                       }
+                                                                                   ],
+                                                                        "error":  null
+                                                                    }
+                                                        },
+                                     "action_path":  {
+                                                         "path":  "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+                                                         "owner":  "NT SERVICE\\TrustedInstaller",
+                                                         "protected":  true,
+                                                         "reparse":  false,
+                                                         "access":  [
+                                                                        {
+                                                                            "type":  "Allow",
+                                                                            "identity":  "NT AUTHORITY\\SYSTEM",
+                                                                            "rights":  "ReadAndExecute, Synchronize",
+                                                                            "inherited":  false
+                                                                        },
+                                                                        {
+                                                                            "type":  "Allow",
+                                                                            "identity":  "BUILTIN\\Administrators",
+                                                                            "rights":  "ReadAndExecute, Synchronize",
+                                                                            "inherited":  false
+                                                                        },
+                                                                        {
+                                                                            "type":  "Allow",
+                                                                            "identity":  "BUILTIN\\Users",
+                                                                            "rights":  "ReadAndExecute, Synchronize",
+                                                                            "inherited":  false
+                                                                        },
+                                                                        {
+                                                                            "type":  "Allow",
+                                                                            "identity":  "NT SERVICE\\TrustedInstaller",
+                                                                            "rights":  "FullControl",
+                                                                            "inherited":  false
+                                                                        },
+                                                                        {
+                                                                            "type":  "Allow",
+                                                                            "identity":  "APPLICATION PACKAGE AUTHORITY\\ALL APPLICATION PACKAGES",
+                                                                            "rights":  "ReadAndExecute, Synchronize",
+                                                                            "inherited":  false
+                                                                        },
+                                                                        {
+                                                                            "type":  "Allow",
+                                                                            "identity":  "APPLICATION PACKAGE AUTHORITY\\所有受限制的应用程序包",
+                                                                            "rights":  "ReadAndExecute, Synchronize",
+                                                                            "inherited":  false
+                                                                        }
+                                                                    ]
+                                                     },
+                                     "script":  {
+                                                    "path":  "C:\\ProgramData\\bench-pilot-guard\\stageb-d1-20261229-1500\\ps_d1_guard.ps1",
+                                                    "owner":  "LAPTOP-7UVF08QB\\Lenovo",
+                                                    "protected":  false,
+                                                    "reparse":  false,
+                                                    "access":  [
+                                                                   {
+                                                                       "type":  "Allow",
+                                                                       "identity":  "NT AUTHORITY\\SYSTEM",
+                                                                       "rights":  "FullControl",
+                                                                       "inherited":  true
+                                                                   },
+                                                                   {
+                                                                       "type":  "Allow",
+                                                                       "identity":  "BUILTIN\\Administrators",
+                                                                       "rights":  "FullControl",
+                                                                       "inherited":  true
+                                                                   }
+                                                               ]
+                                                },
+                                     "out_dir":  {
+                                                     "path":  "C:\\ProgramData\\bench-pilot-guard\\stageb-d1-20261229-1500\\out",
+                                                     "owner":  "LAPTOP-7UVF08QB\\Lenovo",
+                                                     "protected":  false,
+                                                     "reparse":  false,
+                                                     "access":  [
+                                                                    {
+                                                                        "type":  "Allow",
+                                                                        "identity":  "NT AUTHORITY\\SYSTEM",
+                                                                        "rights":  "FullControl",
+                                                                        "inherited":  true
+                                                                    },
+                                                                    {
+                                                                        "type":  "Allow",
+                                                                        "identity":  "BUILTIN\\Administrators",
+                                                                        "rights":  "FullControl",
+                                                                        "inherited":  true
+                                                                    }
+                                                                ]
+                                                 },
+                                     "protected_dir":  {
+                                                           "path":  "C:\\ProgramData\\bench-pilot-guard\\stageb-d1-20261229-1500",
+                                                           "owner":  "LAPTOP-7UVF08QB\\Lenovo",
+                                                           "protected":  true,
+                                                           "reparse":  false,
+                                                           "access":  [
+                                                                          {
+                                                                              "type":  "Allow",
+                                                                              "identity":  "NT AUTHORITY\\SYSTEM",
+                                                                              "rights":  "FullControl",
+                                                                              "inherited":  false
+                                                                          },
+                                                                          {
+                                                                              "type":  "Allow",
+                                                                              "identity":  "BUILTIN\\Administrators",
+                                                                              "rights":  "FullControl",
+                                                                              "inherited":  false
+                                                                          }
+                                                                      ]
+                                                       },
+                                     "parent":  {
+                                                    "path":  "C:\\ProgramData\\bench-pilot-guard",
+                                                    "owner":  "LAPTOP-7UVF08QB\\Lenovo",
+                                                    "protected":  true,
+                                                    "reparse":  false,
+                                                    "access":  [
+                                                                   {
+                                                                       "type":  "Allow",
+                                                                       "identity":  "NT AUTHORITY\\SYSTEM",
+                                                                       "rights":  "FullControl",
+                                                                       "inherited":  false
+                                                                   },
+                                                                   {
+                                                                       "type":  "Allow",
+                                                                       "identity":  "BUILTIN\\Administrators",
+                                                                       "rights":  "FullControl",
+                                                                       "inherited":  false
+                                                                   }
+                                                               ]
+                                                },
+                                     "programdata":  {
+                                                         "path":  "C:\\ProgramData",
+                                                         "owner":  "NT AUTHORITY\\SYSTEM",
+                                                         "protected":  true,
+                                                         "reparse":  false,
+                                                         "access":  [
+                                                                        {
+                                                                            "type":  "Allow",
+                                                                            "identity":  "CREATOR OWNER",
+                                                                            "rights":  "268435456",
+                                                                            "inherited":  false
+                                                                        },
+                                                                        {
+                                                                            "type":  "Allow",
+                                                                            "identity":  "NT AUTHORITY\\SYSTEM",
+                                                                            "rights":  "FullControl",
+                                                                            "inherited":  false
+                                                                        },
+                                                                        {
+                                                                            "type":  "Allow",
+                                                                            "identity":  "BUILTIN\\Administrators",
+                                                                            "rights":  "FullControl",
+                                                                            "inherited":  false
+                                                                        },
+                                                                        {
+                                                                            "type":  "Allow",
+                                                                            "identity":  "BUILTIN\\Users",
+                                                                            "rights":  "ReadAndExecute, Synchronize",
+                                                                            "inherited":  false
+                                                                        },
+                                                                        {
+                                                                            "type":  "Allow",
+                                                                            "identity":  "BUILTIN\\Users",
+                                                                            "rights":  "Write",
+                                                                            "inherited":  false
+                                                                        }
+                                                                    ]
+                                                     }
+                                 }
+                  },
+                  {
+                      "step":  "task_verified",
+                      "ok":  true,
+                      "detail":  {
+                                     "guard_sha256":  "41cc9af060be3f8c7dc20f096424f7ed32ab98276def986c4430efdc34eba3b0",
+                                     "sddl_after":  "O:BAG:SYD:(A;;FA;;;SY)(A;;FA;;;BA)(A;;FR;;;SY)",
+                                     "xml_sha256":  "cbec6a07bfd4d6b2db8a3cce1ce03a7f8136dc53dc11270f88c20c4125c12840",
+                                     "task_verified":  "PASS"
+                                 }
+                  },
+                  {
+                      "step":  "pre_enable_recheck",
+                      "ok":  true,
+                      "detail":  {
+                                     "triggers":  0,
+                                     "xml_same":  true,
+                                     "sddl_same":  true,
+                                     "enabled":  "false"
+                                 }
+                  },
+                  {
+                      "step":  "enable_task",
+                      "ok":  true,
+                      "detail":  {
+                                     "operator":  "LAPTOP-7UVF08QB\\Lenovo",
+                                     "state":  "Ready",
+                                     "enabled_at":  "2026-12-29T14:21:06.241+08:00"
+                                 }
+                  },
+                  {
+                      "step":  "post_enable_recheck",
+                      "ok":  true,
+                      "detail":  {
+                                     "operational_log_enabled":  false,
+                                     "last_task_result":  "267011",
+                                     "last_run_time":  "11/30/1999 00:00:00",
+                                     "note":  "if operational log unavailable it is recorded as unavailable; \u0027no log found\u0027 is not written as \u0027proven no execution\u0027",
+                                     "state":  "Ready"
+                                 }
+                  },
+                  {
+                      "step":  "explicit_start",
+                      "ok":  true,
+                      "detail":  {
+                                     "operator":  "LAPTOP-7UVF08QB\\Lenovo",
+                                     "started_at":  "2026-12-29T14:21:07.613+08:00"
+                                 }
+                  }
+              ],
+    "result":  "PASS",
+    "errors":  [
+
+               ],
+    "ended":  "2026-12-29T14:21:07.615+08:00"
+}
