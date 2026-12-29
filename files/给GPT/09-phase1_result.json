@@ -1,0 +1,120 @@
+﻿{
+    "run_id":  "stageb-d1-20261229-1500",
+    "task_name":  "BenchPilot-D1-Guard-stageb-d1-20261229-1500",
+    "started":  "2026-12-29T14:20:54.814+08:00",
+    "steps":  [
+                  {
+                      "step":  "preconditions",
+                      "ok":  true,
+                      "detail":  {
+                                     "parent_absent":  true,
+                                     "run_dir_absent":  true
+                                 }
+                  },
+                  {
+                      "step":  "create_dirs_acl",
+                      "ok":  true,
+                      "detail":  {
+                                     "run_dir":  {
+                                                     "path":  "C:\\ProgramData\\bench-pilot-guard\\stageb-d1-20261229-1500",
+                                                     "owner":  "LAPTOP-7UVF08QB\\Lenovo",
+                                                     "protected":  true,
+                                                     "reparse":  false,
+                                                     "access":  [
+                                                                    {
+                                                                        "type":  "Allow",
+                                                                        "identity":  "NT AUTHORITY\\SYSTEM",
+                                                                        "rights":  "FullControl",
+                                                                        "inherited":  false
+                                                                    },
+                                                                    {
+                                                                        "type":  "Allow",
+                                                                        "identity":  "BUILTIN\\Administrators",
+                                                                        "rights":  "FullControl",
+                                                                        "inherited":  false
+                                                                    }
+                                                                ]
+                                                 },
+                                     "parent":  {
+                                                    "path":  "C:\\ProgramData\\bench-pilot-guard",
+                                                    "owner":  "LAPTOP-7UVF08QB\\Lenovo",
+                                                    "protected":  true,
+                                                    "reparse":  false,
+                                                    "access":  [
+                                                                   {
+                                                                       "type":  "Allow",
+                                                                       "identity":  "NT AUTHORITY\\SYSTEM",
+                                                                       "rights":  "FullControl",
+                                                                       "inherited":  false
+                                                                   },
+                                                                   {
+                                                                       "type":  "Allow",
+                                                                       "identity":  "BUILTIN\\Administrators",
+                                                                       "rights":  "FullControl",
+                                                                       "inherited":  false
+                                                                   }
+                                                               ]
+                                                }
+                                 }
+                  },
+                  {
+                      "step":  "dummy_program_and_plan",
+                      "ok":  true,
+                      "detail":  {
+                                     "program":  "C:\\ProgramData\\bench-pilot-guard\\stageb-d1-20261229-1500\\d1_dummy_program.bin",
+                                     "plan_sha256":  "555d6bb174a43015a8821bd4b7d9d6284e708b4006ce308012168e52ecf2e756",
+                                     "guid_name":  "{C9B37928-8907-4BDE-A3F2-36D6D82C3980}",
+                                     "program_sha256":  "21881026d72d86bd341d64f565b9d6d853848eea83b357422aa799dafe8a9966",
+                                     "plan_anchor_verified":  true,
+                                     "display_name":  "BenchPilot-D1-Dummy-stageb-d1-20261229-1500"
+                                 }
+                  },
+                  {
+                      "step":  "create_dummy_rule",
+                      "ok":  true,
+                      "detail":  {
+                                     "created_display":  "BenchPilot-D1-Dummy-stageb-d1-20261229-1500",
+                                     "created_name":  "{C9B37928-8907-4BDE-A3F2-36D6D82C3980}"
+                                 }
+                  },
+                  {
+                      "step":  "expected_object",
+                      "ok":  true,
+                      "detail":  {
+                                     "expected_sha256":  "dce423897ee659dc5fcdabce605804cfc3217e334b3660f0ee182d3a0d080c31",
+                                     "program_sha256":  "21881026d72d86bd341d64f565b9d6d853848eea83b357422aa799dafe8a9966",
+                                     "action":  "Block",
+                                     "enabled":  "True",
+                                     "expected_anchor_verified":  true,
+                                     "display_name":  "BenchPilot-D1-Dummy-stageb-d1-20261229-1500",
+                                     "profile":  "Any",
+                                     "direction":  "Outbound",
+                                     "name":  "{C9B37928-8907-4BDE-A3F2-36D6D82C3980}",
+                                     "instance_id":  "{C9B37928-8907-4BDE-A3F2-36D6D82C3980}",
+                                     "program":  "C:\\ProgramData\\bench-pilot-guard\\stageb-d1-20261229-1500\\d1_dummy_program.bin"
+                                 }
+                  },
+                  {
+                      "step":  "copy_guard_script",
+                      "ok":  true,
+                      "detail":  {
+                                     "dst":  "C:\\ProgramData\\bench-pilot-guard\\stageb-d1-20261229-1500\\ps_d1_guard.ps1",
+                                     "sha256":  "41cc9af060be3f8c7dc20f096424f7ed32ab98276def986c4430efdc34eba3b0",
+                                     "bytes":  7559,
+                                     "src":  "D:\\desk-top\\NVIDIA DGX Spark黑客松\\ic27-tmp\\g1a-20261229\\d1\\scripts\\ps_d1_guard.ps1"
+                                 }
+                  },
+                  {
+                      "step":  "copy_evidence",
+                      "ok":  true,
+                      "detail":  {
+                                     "copied":  4
+                                 }
+                  }
+              ],
+    "result":  "PASS",
+    "errors":  [
+
+               ],
+    "ended":  "2026-12-29T14:20:56.609+08:00"
+}
