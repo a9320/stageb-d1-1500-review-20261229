@@ -1,0 +1,13 @@
+{
+ "sealed_at": "2026-12-29T14:21:32",
+ "manifest_files": 23,
+ "manifest_sha256": "c32cdee4d36d336a14879779c2319bfbe48ac93985b5416501da9abb513f4ad9",
+ "companion_sha256": "3459571c5f6ac8775086145e36718f05320d3ffd81fac04c0533394dd5020bc6",
+ "zip_path": "D:/desk-top/NVIDIA DGX Spark黑客松\\ic27-tmp\\g1a-20261229\\evidence-stageb\\d1\\stageb-d1-20261229-1500.zip",
+ "zip_bytes": 386890,
+ "zip_sha256": "7b208c78f3effdca4f559a992f315cfa3071aa78743044d51645e5a0aa2ed67f",
+ "delivery_record": "C:\\ProgramData\\bench-pilot-guard\\stageb-d1-20261229-1500\\delivery_record.json",
+ "delivery_record_readback_verified": true,
+ "evidence_sealing": "PASS",
+ "run_acceptance": "FAIL"
+}
