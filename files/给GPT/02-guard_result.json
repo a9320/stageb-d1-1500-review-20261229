@@ -1,0 +1,103 @@
+﻿{
+    "run_id":  "stageb-d1-20261229-1500",
+    "task_name":  "BenchPilot-D1-Guard-stageb-d1-20261229-1500",
+    "started":  "2026-12-29T14:21:08.259+08:00",
+    "ended":  "2026-12-29T14:21:15.114+08:00",
+    "run_as":  "NT AUTHORITY\\SYSTEM",
+    "pid":  12432,
+    "steps":  [
+                  {
+                      "step":  "identity",
+                      "ok":  true,
+                      "detail":  {
+                                     "identity":  "NT AUTHORITY\\SYSTEM"
+                                 }
+                  },
+                  {
+                      "step":  "load_expected_object",
+                      "ok":  true,
+                      "detail":  {
+                                     "name":  "{C9B37928-8907-4BDE-A3F2-36D6D82C3980}",
+                                     "action":  "Block",
+                                     "enabled":  "True",
+                                     "display_name":  "BenchPilot-D1-Dummy-stageb-d1-20261229-1500",
+                                     "program_sha256":  "21881026d72d86bd341d64f565b9d6d853848eea83b357422aa799dafe8a9966",
+                                     "direction":  "Outbound",
+                                     "sha256":  "dce423897ee659dc5fcdabce605804cfc3217e334b3660f0ee182d3a0d080c31",
+                                     "group":  "BenchPilot-D1-Guard-stageb-d1-20261229-1500",
+                                     "profile":  "Any",
+                                     "instance_id":  "{C9B37928-8907-4BDE-A3F2-36D6D82C3980}",
+                                     "program":  "C:\\ProgramData\\bench-pilot-guard\\stageb-d1-20261229-1500\\d1_dummy_program.bin"
+                                 }
+                  },
+                  {
+                      "step":  "pre_delete_precheck",
+                      "ok":  true,
+                      "detail":  {
+                                     "group_count":  1,
+                                     "actual":  {
+                                                    "name":  "{C9B37928-8907-4BDE-A3F2-36D6D82C3980}",
+                                                    "display_name":  "BenchPilot-D1-Dummy-stageb-d1-20261229-1500",
+                                                    "instance_id":  "{C9B37928-8907-4BDE-A3F2-36D6D82C3980}",
+                                                    "direction":  "Outbound",
+                                                    "action":  "Block",
+                                                    "enabled":  "True",
+                                                    "profile":  "Any",
+                                                    "program":  "C:\\ProgramData\\bench-pilot-guard\\stageb-d1-20261229-1500\\d1_dummy_program.bin",
+                                                    "program_sha256":  "21881026d72d86bd341d64f565b9d6d853848eea83b357422aa799dafe8a9966"
+                                                },
+                                     "checks":  {
+                                                    "name_eq":  true,
+                                                    "display_eq":  true,
+                                                    "instanceid_eq":  true,
+                                                    "direction_eq":  true,
+                                                    "action_eq":  true,
+                                                    "enabled_eq":  true,
+                                                    "profile_eq":  true,
+                                                    "program_eq":  true,
+                                                    "program_sha_eq":  true
+                                                },
+                                     "all_ok":  true
+                                 }
+                  },
+                  {
+                      "step":  "toctou_reread",
+                      "ok":  true,
+                      "detail":  {
+                                     "instance_id":  "{C9B37928-8907-4BDE-A3F2-36D6D82C3980}",
+                                     "reread_count":  1
+                                 }
+                  },
+                  {
+                      "step":  "delete",
+                      "ok":  true,
+                      "detail":  {
+                                     "name":  "{C9B37928-8907-4BDE-A3F2-36D6D82C3980}",
+                                     "command":  "Remove-NetFirewallRule -Name \u003cexpected GUID\u003e -PolicyStore PersistentStore"
+                                 }
+                  },
+                  {
+                      "step":  "post_delete_checks",
+                      "ok":  true,
+                      "detail":  {
+                                     "group_count":  0,
+                                     "same_name_count":  0,
+                                     "same_display_count":  0,
+                                     "same_instanceid_count":  0,
+                                     "checks":  {
+                                                    "group_count_zero":  true,
+                                                    "no_same_name":  true,
+                                                    "no_same_display":  true,
+                                                    "no_same_instanceid":  true
+                                                },
+                                     "all_ok":  true,
+                                     "profiles_after":  "[\r\n    {\r\n        \"Name\":  \"Domain\",\r\n        \"Enabled\":  1,\r\n        \"DefaultInboundAction\":  0,\r\n        \"DefaultOutboundAction\":  0\r\n    },\r\n    {\r\n        \"Name\":  \"Private\",\r\n        \"Enabled\":  0,\r\n        \"DefaultInboundAction\":  0,\r\n        \"DefaultOutboundAction\":  0\r\n    },\r\n    {\r\n        \"Name\":  \"Public\",\r\n        \"Enabled\":  0,\r\n        \"DefaultInboundAction\":  0,\r\n        \"DefaultOutboundAction\":  0\r\n    }\r\n]"
+                                 }
+                  }
+              ],
+    "errors":  [
+
+               ],
+    "result":  "PASS",
+    "self_unregister":  null
+}
