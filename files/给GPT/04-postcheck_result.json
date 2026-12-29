@@ -1,0 +1,32 @@
+{
+ "postcheck_at": "2026-12-29T14:21:32",
+ "probes": {
+  "total_rules": 677,
+  "group_count": 0,
+  "same_name_count": 0,
+  "same_display_count": 0,
+  "same_instanceid_count": 0,
+  "task_exists": false,
+  "benchpilot_task_count": 0
+ },
+ "canonical": {
+  "ok": true,
+  "count": 677,
+  "canonical_status": "OK",
+  "base_hash": "557d1dbc0de3d716c241041373defb3a40c89a19ed8253ada2cd1a5312b79ce9",
+  "filter_hash": "e8943f6ebe204aa756f48a545cd26d1766abe4ce3b686a9ea455a823197edccc",
+  "full_hash": "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89",
+  "base_match": true,
+  "filter_match": true,
+  "full_match": true,
+  "collect_seconds": 7.8
+ },
+ "profiles_equal": true,
+ "group_zero": true,
+ "no_same_name": true,
+ "no_same_display": true,
+ "no_same_instanceid": true,
+ "task_gone": true,
+ "benchpilot_zero": true,
+ "all_ok": true
+}
