@@ -1,0 +1,10 @@
+﻿2026-12-29T14:21:08.278+08:00 guard_start as=NT AUTHORITY\SYSTEM pid=12432
+2026-12-29T14:21:08.309+08:00 STEP identity OK
+2026-12-29T14:21:08.482+08:00 STEP load_expected_object OK
+2026-12-29T14:21:10.588+08:00 STEP pre_delete_precheck OK
+2026-12-29T14:21:11.344+08:00 STEP toctou_reread OK
+2026-12-29T14:21:12.898+08:00 STEP delete OK
+2026-12-29T14:21:15.114+08:00 STEP post_delete_checks OK
+2026-12-29T14:21:15.114+08:00 guard_result_written result=PASS
+2026-12-29T14:21:17.051+08:00 self_unregister=SUCCESS
+2026-12-29T14:21:17.055+08:00 guard_end result=PASS self_unregister=SUCCESS
