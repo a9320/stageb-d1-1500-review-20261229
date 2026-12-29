@@ -1,0 +1,268 @@
+{
+ "step": "D1-PRECHECK",
+ "run_id": "stageb-d1-20261229-1500",
+ "task_name": "BenchPilot-D1-Guard-stageb-d1-20261229-1500",
+ "checked_at": "2026-12-29T14:20:50",
+ "overall": "PASS",
+ "checks": {
+  "is_admin_true": true,
+  "old_fail_intact": true,
+  "task_count_zero": true,
+  "parent_absent": true,
+  "run_dir_absent": true,
+  "programdata_not_reparse": true,
+  "rule_count_677": true,
+  "p0_6_gate_pass": true,
+  "baseline_canonical_ok": true
+ },
+ "old_fail": {
+  "path": "D:/desk-top/NVIDIA DGX Spark黑客松\\ic27-tmp\\g1a-20261227\\evidence-stageb\\1a\\restore_guard_result.json",
+  "exists": true,
+  "bytes": 922,
+  "sha256": "da1e33a752c1234598f907c215499e7ae369acb22a996c09e45de46ff5293066",
+  "intact": true
+ },
+ "probes": {
+  "timestamp": "2026-12-29T14:20:39.556+08:00",
+  "identity": "LAPTOP-7UVF08QB\\Lenovo",
+  "is_admin": true,
+  "ps_version": "5.1.26100.10248",
+  "os": "Microsoft Windows NT 10.0.26300.0",
+  "culture": "zh-CN",
+  "task_count": 0,
+  "parent_exists": false,
+  "run_dir_exists": false,
+  "programdata_reparse": false,
+  "rule_count": 677,
+  "remove_params": [
+   "Action",
+   "All",
+   "AsJob",
+   "AssociatedNetFirewallAddressFilter",
+   "AssociatedNetFirewallApplicationFilter",
+   "AssociatedNetFirewallInterfaceFilter",
+   "AssociatedNetFirewallInterfaceTypeFilter",
+   "AssociatedNetFirewallPortFilter",
+   "AssociatedNetFirewallProfile",
+   "AssociatedNetFirewallSecurityFilter",
+   "AssociatedNetFirewallServiceFilter",
+   "CimSession",
+   "Confirm",
+   "Debug",
+   "Description",
+   "Direction",
+   "DisplayGroup",
+   "DisplayName",
+   "EdgeTraversalPolicy",
+   "Enabled",
+   "ErrorAction",
+   "ErrorVariable",
+   "GPOSession",
+   "Group",
+   "InformationAction",
+   "InformationVariable",
+   "InputObject",
+   "LocalOnlyMapping",
+   "LooseSourceMapping",
+   "Name",
+   "OutBuffer",
+   "OutVariable",
+   "Owner",
+   "PackageFamilyName",
+   "PassThru",
+   "PipelineVariable",
+   "PolicyAppId",
+   "PolicyStore",
+   "PolicyStoreSource",
+   "PolicyStoreSourceType",
+   "PrimaryStatus",
+   "Status",
+   "ThrottleLimit",
+   "TracePolicyStore",
+   "Verbose",
+   "WarningAction",
+   "WarningVariable",
+   "WhatIf"
+  ],
+  "remove_has_InstanceID": false,
+  "remove_has_Name": true,
+  "remove_has_InputObject": true,
+  "remove_has_PolicyStore": true,
+  "cim_key_props": [
+   "CreationClassName",
+   "PolicyRuleName",
+   "SystemCreationClassName",
+   "SystemName"
+  ],
+  "cim_has_InstanceID_key": false,
+  "firewall_rules_reg_acl": [
+   {
+    "type": "Allow",
+    "identity": "NT SERVICE\\mpssvc",
+    "rights": "SetValue, CreateSubKey, CreateLink, Delete, ReadKey",
+    "inherited": true,
+    "inherit_flags": "None",
+    "propagation": "None"
+   },
+   {
+    "type": "Allow",
+    "identity": "NT SERVICE\\mpssvc",
+    "rights": "-536805344",
+    "inherited": true,
+    "inherit_flags": "ContainerInherit, ObjectInherit",
+    "propagation": "InheritOnly"
+   },
+   {
+    "type": "Allow",
+    "identity": "NT AUTHORITY\\SYSTEM",
+    "rights": "SetValue, CreateSubKey, Delete, ReadKey",
+    "inherited": true,
+    "inherit_flags": "None",
+    "propagation": "None"
+   },
+   {
+    "type": "Allow",
+    "identity": "NT AUTHORITY\\SYSTEM",
+    "rights": "-1073676288",
+    "inherited": true,
+    "inherit_flags": "ContainerInherit, ObjectInherit",
+    "propagation": "InheritOnly"
+   },
+   {
+    "type": "Allow",
+    "identity": "BUILTIN\\Administrators",
+    "rights": "SetValue, CreateSubKey, Delete, ReadKey",
+    "inherited": true,
+    "inherit_flags": "None",
+    "propagation": "None"
+   },
+   {
+    "type": "Allow",
+    "identity": "BUILTIN\\Administrators",
+    "rights": "-1073676288",
+    "inherited": true,
+    "inherit_flags": "ContainerInherit, ObjectInherit",
+    "propagation": "InheritOnly"
+   },
+   {
+    "type": "Allow",
+    "identity": "BUILTIN\\Users",
+    "rights": "ReadKey",
+    "inherited": true,
+    "inherit_flags": "ContainerInherit",
+    "propagation": "None"
+   },
+   {
+    "type": "Allow",
+    "identity": "BUILTIN\\Administrators",
+    "rights": "FullControl",
+    "inherited": true,
+    "inherit_flags": "ContainerInherit",
+    "propagation": "None"
+   },
+   {
+    "type": "Allow",
+    "identity": "NT AUTHORITY\\SYSTEM",
+    "rights": "FullControl",
+    "inherited": true,
+    "inherit_flags": "ContainerInherit",
+    "propagation": "None"
+   },
+   {
+    "type": "Allow",
+    "identity": "CREATOR OWNER",
+    "rights": "FullControl",
+    "inherited": true,
+    "inherit_flags": "ContainerInherit",
+    "propagation": "InheritOnly"
+   },
+   {
+    "type": "Allow",
+    "identity": "APPLICATION PACKAGE AUTHORITY\\ALL APPLICATION PACKAGES",
+    "rights": "ReadKey",
+    "inherited": true,
+    "inherit_flags": "ContainerInherit",
+    "propagation": "None"
+   },
+   {
+    "type": "Allow",
+    "identity": "S-1-15-3-1024-1065365936-1281604716-3511738428-1654721687-432734479-3232135806-4053264122-3456934681",
+    "rights": "ReadKey",
+    "inherited": true,
+    "inherit_flags": "ContainerInherit",
+    "propagation": "None"
+   }
+  ],
+  "firewall_rules_reg_error": null
+ },
+ "p0_6_gate": {
+  "interface": {
+   "has_Name": true,
+   "has_PolicyStore": true,
+   "has_InputObject": true,
+   "has_InstanceID": false,
+   "cim_key_props": [
+    "CreationClassName",
+    "PolicyRuleName",
+    "SystemCreationClassName",
+    "SystemName"
+   ],
+   "cim_has_InstanceID_key": false,
+   "atomic_identity_check": "NOT PROVIDED (no InstanceID parameter; deletes by Name/PolicyRuleName key only)"
+  },
+  "equivalent_control": {
+   "firewall_rules_registry_writers": [
+    {
+     "identity": "NT SERVICE\\mpssvc",
+     "rights": "SetValue, CreateSubKey, CreateLink, Delete, ReadKey"
+    },
+    {
+     "identity": "NT AUTHORITY\\SYSTEM",
+     "rights": "SetValue, CreateSubKey, Delete, ReadKey"
+    },
+    {
+     "identity": "BUILTIN\\Administrators",
+     "rights": "SetValue, CreateSubKey, Delete, ReadKey"
+    },
+    {
+     "identity": "BUILTIN\\Administrators",
+     "rights": "FullControl"
+    },
+    {
+     "identity": "NT AUTHORITY\\SYSTEM",
+     "rights": "FullControl"
+    }
+   ],
+   "skipped_inherit_only_or_placeholder": [
+    {
+     "identity": "CREATOR OWNER",
+     "rights": "FullControl",
+     "reason": "placeholder/inherit-only (does not apply to this key itself)"
+    }
+   ],
+   "unexpected_writers": [],
+   "store_write_restricted_to_trusted": true,
+   "threat_model_boundary": "v1.2.7 6.1: trust SYSTEM/Administrators; protect against ordinary users / low-privilege principals; do not defend against an attacker who already has local admin",
+   "fresh_unique_guid_name": "planned (dummy rule Name = fresh random GUID; 128-bit; unique among 677)",
+   "pre_delete_full_field_check": "planned (guard script)",
+   "immediate_delete_after_reread": "planned (guard script: toctou_reread -> Remove-NetFirewallRule -Name <GUID> -PolicyStore PersistentStore)",
+   "post_delete_checks": "planned (group count 0; same-name/display/InstanceID rebuild check; profiles; canonical hash==baseline in POSTCHECK)"
+  },
+  "gate": "PASS",
+  "basis": "interface lacks atomic identity check (recorded); equivalent control = firewall rule store writable only by SYSTEM/Administrators/mpssvc (verified via registry ACL) + threat model trusts SYSTEM/Administrators + fresh unique GUID Name + pre-delete full-field check + immediate delete + post-delete checks"
+ },
+ "baseline": {
+  "ok": true,
+  "count": 677,
+  "canonical_status": "OK",
+  "failure_count": 0,
+  "base_hash": "557d1dbc0de3d716c241041373defb3a40c89a19ed8253ada2cd1a5312b79ce9",
+  "filter_hash": "e8943f6ebe204aa756f48a545cd26d1766abe4ce3b686a9ea455a823197edccc",
+  "full_hash": "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89",
+  "base_match": true,
+  "filter_match": true,
+  "full_match": true,
+  "collect_seconds": 7.8,
+  "snapshot_file": "D:/desk-top/NVIDIA DGX Spark黑客松\\ic27-tmp\\g1a-20261229\\evidence-stageb\\d1\\stageb-d1-20261229-1500\\pre\\baseline_snapshot.json"
+ }
+}
