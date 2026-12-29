@@ -1,0 +1,29 @@
+# MANIFEST · D1 证据目录 · run-id stageb-d1-20261229-1500
+
+除本清单与伴随文件 MANIFEST.sha256.sha256 外共 23 个文件；每行 = 相对路径、SHA-256、字节数。
+
+| 文件 | SHA-256 | 字节数 |
+|---|---|---|
+| `final/final_result.json` | `f65ac8924b561c25dce9337f52bfc09c084c315c5ed9f354ee849da53e97a11e` | 1415 |
+| `final/final_result.sha256` | `247d7d8058dcf3e2b64d081f7a6df8eb0253d6135b17a85d9dfb0809cd5cfb96` | 85 |
+| `guard/guard_log.txt` | `68446467945b5120ce953c08ccc8217fd06f7ffcf609661bbc841dda5e3ec117` | 599 |
+| `guard/guard_result.json` | `9bc2e710cd09398e8bf2e6ed0bf6ecb1987ecba01cb57417d836008e5e130d4b` | 6239 |
+| `phase1/expected_object.json` | `dce423897ee659dc5fcdabce605804cfc3217e334b3660f0ee182d3a0d080c31` | 838 |
+| `phase1/expected_object.sha256` | `776d297ce4e7ca8d1b02ba9043cc75ff0e3b1c650f08dab075ef1f9a82f406fa` | 91 |
+| `phase1/expected_object_plan.json` | `555d6bb174a43015a8821bd4b7d9d6284e708b4006ce308012168e52ecf2e756` | 765 |
+| `phase1/expected_object_plan.sha256` | `284ff3f19bbe9f9cb8a15d6b69de9a677452d5e61eb46f4326f7bf890d9401dc` | 96 |
+| `phase1/phase1_result.json` | `6a14aa1f35625a996417169220f22b5dbf13c6319d31a58d3bb48b2ee5307b8a` | 7484 |
+| `post/post_snapshot.json` | `c48c675b2e20c652f18469c20de9fba494b84ed4ab7c5ef6e76e6f80b2a599d4` | 5293386 |
+| `post/postcheck_result.json` | `44ac8185c6fda72781786ee50bd27f990d6ea78cca7b6f8379774505c94af2a7` | 875 |
+| `pre/baseline_snapshot.json` | `6620b295c6f60fe3b4e282b683faecf70357712383f26407d7d703c94ecedf9f` | 5293381 |
+| `pre/precheck_result.json` | `64ea44a13d847cf047b521e509a90a67b6b436341d686fd1ba53a6fa41dca1b2` | 8162 |
+| `pre/probe.ps1` | `36627562fbd05b0ee8d62b12954868db6351258a53ee7dcf25c4d91327a1406d` | 3061 |
+| `pre/probes.json` | `76a50d041cee065c5ac91df1ccd323e5843cd3985ef698d8499e3815892d7bb2` | 9151 |
+| `pre/profiles.json` | `ce760aba1054b71898b289a771fd36ba0ef591e8a8eb209b5aefbbb08ea43abc` | 432 |
+| `reports/D1报告-20261229.md` | `49d55742f7d4928c016dbc9e8aead949a7717873f3fe99a135ce97aea85b4c53` | 693 |
+| `reports/plan_annex_scripts_sha256.md` | `18a6a940513fea2e46097f17759080a2fed4d4c0189b3b9dc31f74f450c1c1f5` | 1924 |
+| `task/acl_collection.json` | `ce30cc1cf64d1d063b545382801f98b7f16b8be180c382812c73e3d719bf857b` | 15390 |
+| `task/register_input.xml` | `c905250625e879183a934ef22e3d0ee82cff5234d87f2b3fdbc3bf07d02be82f` | 1356 |
+| `task/task.xml` | `cbec6a07bfd4d6b2db8a3cce1ce03a7f8136dc53dc11270f88c20c4125c12840` | 1499 |
+| `task/task_result.json` | `3d23b34947d346a1eb7885e4806dfae7b3efb48ba91fcc26a0e7344ac4a5ab84` | 30576 |
+| `task/task_sddl.json` | `9be641c26f89271fabe2ab8f2f7c128708291a02de0a9df679c64b3d66f16155` | 355 |
